@@ -2,7 +2,7 @@
 
 # Hamza Farah
 
-**Cybersikkerhet · Skysikkerhet · Masterstudent ved OsloMet**
+**Cybersikkerhet · Skysikkerhet**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-farah-507113298/)
 ![Oslo](https://img.shields.io/badge/Oslo-Norge-555555?style=for-the-badge)
@@ -17,6 +17,7 @@ Jeg har en bachelor i cybersikkerhet og tar nå master i nettskybaserte tjeneste
 
 | Prosjekt | Hva jeg gjorde | Verktøy |
 |:---|:---|:---|
+| [**canario-project**](https://github.com/Hmz2k/canario-project) | Designet en plattform for trygg utrulling av nettsider, med felles pipeline, staging og produksjon, automatisk rollback og feature flags | GitLab CI/CD, Docker Swarm, OpenStack, FastAPI |
 | [**vault-lab**](https://github.com/Hmz2k/vault-lab) | Fant og fikset to måter passord lekket på, og satte opp databasepassord som slettes av seg selv | Vault, PostgreSQL, Docker |
 | [**k8s-rbac-lab**](https://github.com/Hmz2k/k8s-rbac-lab) | Gikk fra full tilgang til bare det appen faktisk trenger | Kubernetes, kind, RBAC |
 | [**detection-lab**](https://github.com/Hmz2k/detection-lab) | Fant fire angrep i Kubernetes mens de skjedde, skrev en egen regel for noe Falco ikke fanget, og fjernet falske varsler uten å skjule ekte angrep | Falco, Kubernetes, kind |
@@ -35,7 +36,8 @@ Disse prosjektene er gjort for oppdragsgivere og er konfidensielle. Derfor ligge
 * **Web og API sikkerhet:** testing av REST API og webapplikasjoner, blant annet injeksjon og feil i tilgangskontroll
 * **Tilgangsstyring:** RBAC og minste privilegium i Microsoft Entra, Kubernetes og Vault
 * **Håndtering av hemmeligheter:** lagring, tilgangsregler, tokens som utløper og passord som lages ved behov
-* **Sky og drift:** Docker, Kubernetes, Linux og grunnleggende Azure
+* **Sky og drift:** Docker, Docker Swarm, Kubernetes, OpenStack, Linux og grunnleggende Azure
+* **CI/CD:** felles GitLab pipelines med versjoner, staging og produksjon, automatisk rollback og feature flags
 * **Nettverk og analyse:** kartlegging og trafikkanalyse med Nmap, Wireshark og tcpdump
 * **Risiko og rapportering:** vurdere hvor alvorlig et funn er, prioritere tiltak og skrive rapporter som både teknikere og ledere forstår
 * **Styring og regelverk:** sikkerhetsgjennomganger med utgangspunkt i ISO 27001 og GDPR
@@ -51,6 +53,8 @@ Disse prosjektene er gjort for oppdragsgivere og er konfidensielle. Derfor ligge
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-000000?style=flat&logo=owasp&logoColor=white)
 ![SQLmap](https://img.shields.io/badge/SQLmap-8B0000?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat&logo=openstack&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat&logo=vault&logoColor=black)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
