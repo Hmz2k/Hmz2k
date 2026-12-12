@@ -27,6 +27,7 @@ Ved siden av studiene jobber jeg innenfor sikkerhetsbransjen. Der er overvåking
 |:---|:---|:---|
 | [**canario-project**](https://github.com/Hmz2k/canario-project) | Designet en plattform for trygg utrulling av nettsider, med felles pipeline, staging og produksjon, automatisk rollback og feature flags | GitLab CI/CD, Docker Swarm, OpenStack, FastAPI |
 | [**detection-lab**](https://github.com/Hmz2k/detection-lab) | Fant fire angrep i Kubernetes mens de skjedde, skrev en egen regel for noe Falco ikke fanget, og fjernet falske varsler uten å skjule ekte angrep | Falco, Kubernetes, kind |
+| [**web-pentest-lab**](https://github.com/Hmz2k/web-pentest-lab) | Penetrasjonstest av en sårbar nettbutikk: fant 18 sårbarheter, blant annet SQL injeksjon, XSS og et svakt adminpassord, og leverte prioriterte tiltak | Kali Linux, sqlmap, Hydra, OWASP ZAP |
 | [**vault-lab**](https://github.com/Hmz2k/vault-lab) | Fant og fikset to måter passord lekket på, og satte opp databasepassord som slettes av seg selv | Vault, PostgreSQL, Docker |
 | [**k8s-rbac-lab**](https://github.com/Hmz2k/k8s-rbac-lab) | Gikk fra full tilgang til bare det appen faktisk trenger | Kubernetes, kind, RBAC |
 
@@ -84,6 +85,7 @@ Disse prosjektene er gjort for oppdragsgivere og er konfidensielle. Derfor ligge
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-000000?style=flat&logo=owasp&logoColor=white)
 ![Nikto](https://img.shields.io/badge/Nikto-8B0000?style=flat)
 ![SQLmap](https://img.shields.io/badge/SQLmap-8B0000?style=flat)
+![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=flat)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
