@@ -8,7 +8,6 @@ Jeg bygger og sikrer plattformer i skyen, med fokus på overvåking, tilgangssty
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-farah-507113298/)
 ![Oslo](https://img.shields.io/badge/Oslo-Norge-555555?style=for-the-badge)
-![Sommerjobb 2027](https://img.shields.io/badge/Åpen_for-sommerjobb_2027-2EA44F?style=for-the-badge)
 
 </div>
 
@@ -66,8 +65,6 @@ Disse prosjektene er gjort for oppdragsgivere og er konfidensielle. Derfor ligge
 * Sikkerhetsgjennomganger med utgangspunkt i ISO 27001 og GDPR
 * Menneskelig risiko: sosial manipulering, quishing og bevisstgjøring
 
-**Programmering:** Python, Bash og SQL
-
 ## Verktøy
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
@@ -88,6 +85,7 @@ Disse prosjektene er gjort for oppdragsgivere og er konfidensielle. Derfor ligge
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
