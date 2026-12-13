@@ -46,7 +46,6 @@ Disse prosjektene er gjort for oppdragsgivere og er konfidensielle. Derfor ligge
 **Sikkerhet**
 * Sikkerhetstesting med OWASP Top 10 som utgangspunkt: kartlegging, sårbarhetsvurdering og Proof of Concept
 * Testing av REST API og webapplikasjoner, blant annet injeksjon og feil i tilgangskontroll
-* Deteksjon av angrep i Kubernetes i sanntid med Falco, med funn koblet til MITRE ATT&CK
 * Kartlegging og trafikkanalyse med Nmap, Wireshark og tcpdump
 
 **Sky og DevOps**
