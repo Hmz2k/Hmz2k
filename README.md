@@ -2,10 +2,6 @@
 
 # Hamza Farah
 
-**Cybersikkerhet · Sky og DevOps · Microsoft Azure**
-
-Jeg bygger og sikrer plattformer i skyen, med fokus på overvåking, tilgangsstyring og trygge utrullinger.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-farah-507113298/)
 ![Oslo](https://img.shields.io/badge/Oslo-Norge-555555?style=for-the-badge)
 
